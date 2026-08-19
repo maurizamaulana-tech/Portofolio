@@ -1,0 +1,29 @@
+{
+  "profile": {
+    "name": "Mauriza Maulana Arrasya",
+    "role": "IoT & Embedded System Enthusiast | Tech Developer",
+    "bio": "Fokus pada pengembangan sistem IoT, analisis data fisik, dan energi terbarukan."
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "Monitoring PLTS Komunal Desa",
+      "category": "IoT & Renewable Energy",
+      "desc": "Sistem pemantauan tegangan dan arus panel surya berbasis IoT.",
+      "longDesc": "Proyek ini dirancang untuk memantau performa dan efisiensi panel listrik tenaga surya (PLTS) di area pedesaan secara real-time. Menggunakan mikrokontroler ESP32 dan protokol MQTT untuk mengirimkan telemetri arus dan tegangan ke server Grafana.",
+      "tech": ["IoT", "ESP32", "MQTT", "Grafana"],
+      "githubLink": "https://github.com",
+      "liveLink": "https://example.com"
+    },
+    {
+      "id": 2,
+      "title": "Simulasi Konservasi Energi Roller Coaster",
+      "category": "Physics & Simulation",
+      "desc": "Model eksperimental untuk menguji hukum kekekalan energi mekanik.",
+      "longDesc": "Eksperimen berbasis C++ dan sensor kecepatan untuk memvalidasi teori kekekalan energi pada lintasan roller coaster mini. Mengukur energi kinetik dan potensial di setiap titik lintasan secara presisi.",
+      "tech": ["C++", "Physics", "Sensors"],
+      "githubLink": "https://github.com",
+      "liveLink": ""
+    }
+  ]
+}

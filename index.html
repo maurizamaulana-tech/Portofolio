@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio - Mauriza</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Custom Cursor Glow -->
+  <div class="cursor-glow"></div>
+
+  <header class="hero">
+    <nav>
+      <span class="logo" id="user-initials">MMA.</span>
+      <div class="status-badge"><span class="pulse"></span> Available for projects</div>
+    </nav>
+    <div class="hero-content">
+      <h1 id="user-name">Mauriza Maulana</h1>
+      <p id="user-role" class="tagline">Loading role...</p>
+      <p id="user-bio" class="bio">Loading bio...</p>
+      <a href="#projects" class="btn-primary">Lihat Project &darr;</a>
+    </div>
+  </header>
+
+  <main id="projects" class="container">
+    <div class="section-header">
+      <h2>Featured Works</h2>
+      <div class="filter-wrapper" id="filter-container">
+        <button class="filter-btn active" data-category="all">Semua</button>
+      </div>
+    </div>
+
+    <!-- Grid Project -->
+    <div class="project-grid" id="project-grid"></div>
+  </main>
+
+  <!-- Modal Popup Detail Project -->
+  <div class="modal-overlay" id="project-modal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close-btn" aria-label="Tutup modal">&times;</button>
+      <div class="modal-body">
+        <span class="card-category" id="modal-category">CATEGORY</span>
+        <h2 id="modal-title">Project Title</h2>
+        <div class="tech-stack" id="modal-tech"></div>
+        <hr class="modal-divider">
+        <p class="modal-desc" id="modal-desc">Detailed project description will appear here.</p>
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; <span id="year"></span> — Built with Vanilla Stack</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
